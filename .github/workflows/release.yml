@@ -41,7 +41,7 @@ jobs:
           git checkout FETCH_HEAD -- build.gradle.kts
       - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: 21 }
-      - uses: gradle/actions/setup-gradle@v5
+      - uses: gradle/actions/setup-gradle@v6
       - name: Build
         run: ./gradlew build --no-daemon -PreleaseVersion="$VERSION"
       - name: GitHub release
